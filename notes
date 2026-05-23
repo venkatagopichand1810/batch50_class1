@@ -1,0 +1,31 @@
+
+what is javascript 
+
+javascript is the progrmaming language, mainly used to make websites interactive and dynamic
+javascript adds the functionlity and behavior to the websites 
+
+
+javascirpt variables
+
+in javascript, a variable is the named contianer used to store the data that can change during the execution of the program 
+
+it allows us to save the inforamtion in memery and use it whenever needed in the program
+
+
+<!-- 
+
+a variable is the box with the label where we can keep the data
+
+we can declare the variable 
+var
+let 
+const 
+
+ -->
+
+
+
+ javascript is automatic type conversion 
+
+
+var a = 100;
