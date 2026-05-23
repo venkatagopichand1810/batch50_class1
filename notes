@@ -25,7 +25,7 @@ const
 
 
 
- javascript is automatic type conversion 
+ javascript is automatic type conversion and we need to do from ourside, javascirpt will do autoamtically
 
 
 var a = 100;
