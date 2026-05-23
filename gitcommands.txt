@@ -1,0 +1,10 @@
+
+
+1) first time after creating the repo
+===============================================
+git init  => initialize the git in your local 
+git status => it will give the status of the files 
+git add . => it will add all our files and make it ready to push
+git commit -m "pushing git commands" 
+ git remote add origin https://github.com/venkatagopichand1810/batch50_class1.git (1st)
+  git push --set-upstream origin master(1st time)
